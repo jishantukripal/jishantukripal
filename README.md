@@ -27,7 +27,7 @@
 
 <table border="0" width="100%">
   <tr>
-    <td width="65%" valign="middle">
+    <td valign="middle">
       <h3>🚀 &nbsp;About Me</h3>
       <p>
         I am an <b>ECE Engineer</b> passionate about the intersection of hardware, <b>Web3</b>, and <b>AI Research</b>. My work focuses on <b>Community Led Growth</b> and the practical application of emerging tech.
@@ -39,10 +39,6 @@
         🌱 &nbsp; <b>I explore:</b> Decentralized networks, AI model research, and sustainable community ecosystems.
       </p>
     </td>
-    <td width="5%"></td>
-    <td width="30%" valign="middle" align="center">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding Gif">
-    </td>
   </tr>
 </table>
 
@@ -52,15 +48,3 @@
 
 <br/>
 
-<div align="center">
-  <h3>📊 Activity Graph</h3>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jishantukripal&theme=react-dark&hide_border=true&area=true" width="100%" alt="Activity Graph" />
-  
-  <br/><br/>
-  
-  <br/>
-  
-  <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer"/>
-
-</div>
